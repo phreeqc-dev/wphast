@@ -19,6 +19,7 @@
             <ComponentRef Id="PHREEQC_ThermoddemV1.10_15Dec2020.dat" />
             <ComponentRef Id="pitzer.dat" />
             <ComponentRef Id="sit.dat" />
+            <ComponentRef Id="THEREDA_2026_01_PHRQ_r17.dat" />
             <ComponentRef Id="Tipping_Hurley.dat" />
             <ComponentRef Id="wateq4f.dat" />
         </ComponentGroup>
@@ -76,6 +77,9 @@
                 </Component>
                 <Component Id="sit.dat" Guid="*">
                   <File Id="sit.dat" KeyPath="yes" Source="$(var.DbDir)\sit.dat" />
+                </Component>
+                <Component Id="THEREDA_2026_01_PHRQ_r17.dat" Guid="*">
+                  <File Id="THEREDA_2026_01_PHRQ_r17.dat" Name="THEREDA_2026-01_PHRQ_r17.dat" KeyPath="yes" Source="$(var.DbDir)\THEREDA_2026-01_PHRQ_r17.dat" />
                 </Component>
                 <Component Id="Tipping_Hurley.dat" Guid="*">
                   <File Id="Tipping_Hurley.dat" KeyPath="yes" Source="$(var.DbDir)\Tipping_Hurley.dat" />
